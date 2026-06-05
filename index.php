@@ -11,7 +11,7 @@ $page_title = 'Mon Blog';
 require_once 'includes/header.php';
 ?>
 
-<h1>Mon Blog</h1>
+<h1>MON BLOG</h1>
 
 <div class="articles-grid">
     <?php while ($article = $result->fetch_assoc()): ?>
